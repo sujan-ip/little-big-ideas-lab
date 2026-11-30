@@ -12,7 +12,6 @@ Users can save meal entries, list food for donation, and claim donations for col
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
 git clone <this-repository-url>
